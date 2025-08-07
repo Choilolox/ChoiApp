@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "226088994236",
+    "project_id": "choi-3e450",
+    "storage_bucket": "choi-3e450.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226088994236:android:d1b09e52d2112219f457b9",
+        "android_client_info": {
+          "package_name": "com.example.choi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACiVzCoGhQEJyDKUIpmHSMl1Ey4A14qb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
